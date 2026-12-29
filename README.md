@@ -1,4 +1,4 @@
-## Introdução 📖
+# Previsão de vendas da Corporación Favorita\n\n[Notebook principal](main.ipynb)\n\n## Introdução 📖
 
 Neste projeto usaremos a previsão de séries temporais para prever as vendas nas lojas com base em dados da Corporación Favorita, uma grande rede varejista de alimentos sediada no Equador.
 
@@ -24,8 +24,8 @@ Nossa abordagem para resolver esse problema inclui as seguintes etapas principai
 - **Pré-processamento e limpeza de dados**
 - **Engenharia de recursos**
 - **Análise Exploratória de Dados (EDA)**
-- **Desenvolvimento de modelos (Qual?)**
-- **Avaliação do modelo usando a raiz do erro quadrático médio (RMSE) em vez do RMSLE como métrica**
+- **Desenvolvimento de modelos de previsão**
+- **Avaliação temporal das previsões**
 
 ### Pré-processamento de dados 🛠️
 
@@ -36,12 +36,10 @@ Limpamos os dados e manipulamos valores ausentes. Além disso, mesclamos conjunt
 
 - **Otimização:**Usamos o otimizador Adam com uma taxa de aprendizado de 0,001.
 - **Função de perda:**Erro quadrático médio (RMSE).
-- **Épocas:**.
-- **Avaliação do modelo:**A métrica de avaliação final foi a Raiz do Erro Logarítmico Quadrático Médio (RMSLE).
+## Como comparar as previsões
 
-## Resultados 📈
+Separe o período final para teste e use apenas datas anteriores no treino. Para cada loja e série de vendas, use como referência o último valor conhecido do mesmo dia da semana antes do início do teste.
 
-## Discussão: Interpretação dos resultados, limitações encontradas, e possíveis melhorias.
+Compare o modelo e a referência nas mesmas datas. O RMSE mede o erro na escala das vendas e o RMSLE mede diferenças na escala logarítmica para valores não negativos. Informe a métrica usada, o período e a quantidade de observações em cada comparação.
 
-## Conclusão 🎯
-
+Ao analisar os maiores erros, confira se coincidem com feriados ou mudanças de demanda. Essa comparação é um roteiro de avaliação, sem estimativas de desempenho publicadas aqui.
